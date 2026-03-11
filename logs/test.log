@@ -1,0 +1,73 @@
+
+2026-03-11 11:02:29,211 - INFO - --- Starting Test Case for Product: iphone12 ---
+2026-03-11 11:02:31,576 - INFO - --- Starting Test Case for Product: iphone  ---
+2026-03-11 11:02:33,001 - INFO - Logging in with user: demouser
+2026-03-11 11:02:34,935 - INFO - Logging in with user: demouser
+2026-03-11 11:02:36,351 - INFO - Searching for product: iphone12
+2026-03-11 11:02:37,064 - INFO - Adding iphone12 to cart
+2026-03-11 11:02:37,761 - INFO - Searching for product: iphone 
+2026-03-11 11:02:38,270 - INFO - Proceeding to checkout
+2026-03-11 11:02:38,396 - INFO - Adding iphone  to cart
+2026-03-11 11:02:39,330 - INFO - Filling shipping details for sai p
+2026-03-11 11:02:39,524 - INFO - Proceeding to checkout
+2026-03-11 11:02:40,579 - INFO - Filling shipping details for Manivas T
+2026-03-11 11:02:42,421 - INFO - Verifying order status
+2026-03-11 11:02:43,709 - INFO - Verifying order status
+2026-03-11 11:02:44,987 - INFO - Initiating receipt download (PDF)
+2026-03-11 11:02:45,296 - INFO - Initiating receipt download (PDF)
+2026-03-11 11:02:45,592 - INFO - --- Test Completed Successfully for iphone12 ---
+2026-03-11 11:02:45,918 - INFO - --- Test Completed Successfully for iphone  ---
+2026-03-11 11:03:12,613 - INFO - --- Starting Test Case for Product: iphone  ---
+2026-03-11 11:03:12,794 - INFO - --- Starting Test Case for Product: iphone12 ---
+2026-03-11 11:03:15,866 - INFO - Logging in with user: demouser
+2026-03-11 11:03:16,146 - INFO - Logging in with user: demouser
+2026-03-11 11:03:18,877 - INFO - Searching for product: iphone 
+2026-03-11 11:03:19,086 - INFO - Searching for product: iphone12
+2026-03-11 11:03:19,540 - INFO - Adding iphone  to cart
+2026-03-11 11:03:19,736 - INFO - Adding iphone12 to cart
+2026-03-11 11:03:20,706 - INFO - Proceeding to checkout
+2026-03-11 11:03:20,899 - INFO - Proceeding to checkout
+2026-03-11 11:03:21,754 - INFO - Filling shipping details for Manivas T
+2026-03-11 11:03:21,946 - INFO - Filling shipping details for sai p
+2026-03-11 11:03:25,131 - INFO - Verifying order status
+2026-03-11 11:03:25,229 - INFO - Verifying order status
+2026-03-11 11:03:26,569 - INFO - Initiating receipt download (PDF)
+2026-03-11 11:03:27,155 - INFO - --- Test Completed Successfully for iphone  ---
+2026-03-11 11:03:27,656 - INFO - Initiating receipt download (PDF)
+2026-03-11 11:03:28,320 - INFO - --- Test Completed Successfully for iphone12 ---
+2026-03-11 11:04:28,746 - INFO - --- Starting Test Case for Product: iphone12 ---
+2026-03-11 11:04:28,813 - INFO - --- Starting Test Case for Product: iphone12 ---
+2026-03-11 11:04:32,060 - INFO - Logging in with user: demouser
+2026-03-11 11:04:32,087 - INFO - Logging in with user: demouser
+2026-03-11 11:04:35,018 - INFO - Searching for product: iphone12
+2026-03-11 11:04:35,281 - INFO - Searching for product: iphone12
+2026-03-11 11:04:35,687 - INFO - Adding iphone12 to cart
+2026-03-11 11:04:35,907 - INFO - Adding iphone12 to cart
+2026-03-11 11:04:36,805 - INFO - Proceeding to checkout
+2026-03-11 11:04:37,064 - INFO - Proceeding to checkout
+2026-03-11 11:04:37,860 - INFO - Filling shipping details for Manivas T
+2026-03-11 11:04:38,118 - INFO - Filling shipping details for sai p
+2026-03-11 11:04:40,819 - INFO - Verifying order status
+2026-03-11 11:04:41,249 - INFO - Verifying order status
+2026-03-11 11:04:41,927 - INFO - Initiating receipt download (PDF)
+2026-03-11 11:04:42,282 - INFO - Initiating receipt download (PDF)
+2026-03-11 11:04:42,502 - INFO - --- Test Completed Successfully for iphone12 ---
+2026-03-11 11:04:42,903 - INFO - --- Test Completed Successfully for iphone12 ---
+2026-03-11 12:48:07,557 - INFO - --- Starting Test Case for Product: iphone12 ---
+2026-03-11 12:48:08,051 - INFO - --- Starting Test Case for Product: iphone12 ---
+2026-03-11 12:48:11,303 - INFO - Logging in with user: demouser
+2026-03-11 12:48:11,446 - INFO - Logging in with user: demouser
+2026-03-11 12:48:14,616 - INFO - Searching for product: iphone12
+2026-03-11 12:48:14,673 - INFO - Searching for product: iphone12
+2026-03-11 12:48:15,296 - INFO - Adding iphone12 to cart
+2026-03-11 12:48:15,322 - INFO - Adding iphone12 to cart
+2026-03-11 12:48:16,467 - INFO - Proceeding to checkout
+2026-03-11 12:48:16,494 - INFO - Proceeding to checkout
+2026-03-11 12:48:17,533 - INFO - Filling shipping details for sai p
+2026-03-11 12:48:17,567 - INFO - Filling shipping details for Manivas T
+2026-03-11 12:48:20,636 - INFO - Verifying order status
+2026-03-11 12:48:20,677 - INFO - Verifying order status
+2026-03-11 12:48:22,246 - INFO - Initiating receipt download (PDF)
+2026-03-11 12:48:22,774 - INFO - Initiating receipt download (PDF)
+2026-03-11 12:48:22,819 - INFO - --- Test Completed Successfully for iphone12 ---
+2026-03-11 12:48:23,463 - INFO - --- Test Completed Successfully for iphone12 ---
